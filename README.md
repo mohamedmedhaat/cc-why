@@ -33,10 +33,10 @@ the whole chat had to be saved to the cache again after each one.
 
 ## Install
 
-Python 3.10 or newer. From this folder:
+Python 3.10 or newer.
 
 ```
-pipx install .        # or: pip install .
+pipx install git+https://github.com/mohamedmedhaat/cc-why        # or: pip install git+...
 ```
 
 ## Use
@@ -48,7 +48,7 @@ cc-why --json         # every cause, for your own charts
 cc-why --root DIR     # records kept somewhere else (default ~/.claude/projects)
 ```
 
-To try it without records of your own: `python examples/make_demo.py demo && cc-why --root demo`
+To try it without records of your own, in a copy of this repository: `python examples/make_demo.py demo && cc-why --root demo`
 
 ## How it differs from ccusage
 
